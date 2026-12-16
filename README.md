@@ -16,9 +16,9 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Hacker News Item API](#hacker-news-item-api) | `/v2/hackernews/item` | 1 | Fetch one Hacker News story or comment by numeric id or item URL. |
-| [Hacker News Search API](#hacker-news-search-api) | `/v2/hackernews/search` | 1 | Search Hacker News stories by keyword, or read the front page at news.ycombinator.com. |
-| [Hacker News User API](#hacker-news-user-api) | `/v2/hackernews/user` | 1 | Fetch one Hacker News profile by username or profile URL. |
+| [Hacker News Item API](#hacker-news-item-api) | `/v2/hackernews/item` | 100 | Fetch one Hacker News story or comment by numeric id or item URL. |
+| [Hacker News Search API](#hacker-news-search-api) | `/v2/hackernews/search` | 100 | Search Hacker News stories by keyword, or read the front page at news.ycombinator.com. |
+| [Hacker News User API](#hacker-news-user-api) | `/v2/hackernews/user` | 100 | Fetch one Hacker News profile by username or profile URL. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Fetch one Hacker News story or comment by numeric id or item URL.
 
-`GET | POST https://api.piloterr.com/v2/hackernews/item` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/hackernews/item` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -170,7 +170,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Hacker News stories by keyword, or read the front page at news.ycombinator.com.
 
-`GET | POST https://api.piloterr.com/v2/hackernews/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/hackernews/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -304,7 +304,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Fetch one Hacker News profile by username or profile URL.
 
-`GET | POST https://api.piloterr.com/v2/hackernews/user` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/hackernews/user` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -447,7 +447,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/hackernews/item` **1**, `/v2/hackernews/search` **1**, `/v2/hackernews/user` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/hackernews/item` **100**, `/v2/hackernews/search` **100**, `/v2/hackernews/user` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Hacker News API return?
 
